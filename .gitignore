@@ -1,0 +1,10 @@
+# Deep Learning models
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.mat
+
+# Specific folder (optional)
+pretrained-model/
+
